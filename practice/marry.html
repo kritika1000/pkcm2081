@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Will You Marry Me?</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    text-align:center;
+    background: linear-gradient(45deg, #ff9a9e, #fad0c4, #fbc2eb);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    position:relative;
+}
+
+h1{
+    font-size:50px;
+    color:white;
+    text-shadow:2px 2px 5px black;
+}
+
+button{
+    padding:12px 25px;
+    font-size:20px;
+    margin:10px;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+.yes{
+    background-color:#4CAF50;
+    color:white;
+}
+
+.no{
+    background-color:#ff4d4d;
+    color:white;
+}
+
+.doll{
+    position:absolute;
+    font-size:60px;
+    animation: dance 1s infinite alternate;
+}
+
+.left{
+    left:-100px;
+    top:20px;
+}
+
+.right{
+    right:-100px;
+    top:20px;
+}
+
+@keyframes dance{
+    from{transform: rotate(-10deg) translateY(0);}
+    to{transform: rotate(10deg) translateY(-10px);}
+}
+
+#message{
+    margin-top:20px;
+    font-size:28px;
+    color:white;
+}
+</style>
+
+<script>
+function yesClick(){
+    document.getElementById("message").innerHTML =
+    "💖 Yay! You made me the happiest person! 💍";
+}
+
+function noClick(){
+    document.getElementById("message").innerHTML =
+    "😅 Oh no! Think again please...";
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="doll left">💃</div>
+
+<h1>💍 Will You Marry Me? 💍</h1>
+
+<button class="yes" onclick="yesClick()">Yes ❤️</button>
+<button class="no" onclick="noClick()">No 💔</button>
+
+<div id="message"></div>
+
+<div class="doll right">🕺</div>
+
+</div>
+
+</body>
+</html>
